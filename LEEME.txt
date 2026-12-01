@@ -1,0 +1,6 @@
+1) Copiá esta carpeta a tu compu (ej. Documentos) y abrila en VS Code (Archivo > Abrir carpeta).
+2) Plantilla: duplicá plantilla.py como parcial.py y completá.
+3) Datos de práctica en datos/ (los 4 parciales). Corré desde la carpeta del parcial: python3 parcial.py
+4) Snippets: Cmd+Shift+P > "Snippets: Configure Snippets" > python > pegá el contenido de snippets_python.json
+   (dentro de las llaves principales). Después escribís leercsv, guardar, log, tryex, menu, reglas, rnd + Tab.
+5) Git: git init && git add . && git commit -m "plantilla" (opcional, subilo a tu GitHub).

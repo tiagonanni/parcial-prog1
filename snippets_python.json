@@ -1,0 +1,9 @@
+{
+  "leer csv": {"prefix": "leercsv", "body": ["with open(${1:ruta}, \"r\", encoding=\"utf-8\") as archivo:", "    lector = csv.reader(archivo)", "    next(lector)", "    for fila in lector:", "        $0"], "description": "Leer CSV"},
+  "guardar csv w": {"prefix": "guardar", "body": ["with open(${1:ruta}, \"w\", newline=\"\", encoding=\"utf-8\") as archivo:", "    escritor = csv.writer(archivo)", "    escritor.writerow(${2:campos})", "    for fila in ${3:filas}:", "        escritor.writerow($0)"], "description": "Guardar CSV con w"},
+  "log append": {"prefix": "log", "body": ["with open(${1:ruta}, \"a\", encoding=\"utf-8\") as archivo:", "    archivo.write(f\"{datetime.now():%d/%m/%Y %H:%M} | ${2:msg}\\n\")"], "description": "Agregar linea con a"},
+  "try except": {"prefix": "tryex", "body": ["try:", "    $1", "except ${2:ValueError}:", "    print(\"${3:Error}\")"], "description": "try/except"},
+  "menu while": {"prefix": "menu", "body": ["while True:", "    mostrar_menu()", "    try:", "        opcion = int(input(\"Elegí una opción: \"))", "    except ValueError:", "        print(\"Opción inválida\")", "        continue", "    if opcion == 1:", "        $0", "    elif opcion == 0:", "        break", "    else:", "        print(\"Opción inválida\")"], "description": "Menú con int(input)"},
+  "reglas": {"prefix": "reglas", "body": ["if ${1:id} in recibidos:", "    resultado = \"duplicado\"", "elif ${2:condicion}:", "    resultado = \"${3:otro}\"", "else:", "    resultado = \"aplicado\"", "recibidos.add($1)"], "description": "Cadena de reglas"},
+  "random datetime": {"prefix": "rnd", "body": ["import random", "from datetime import datetime", "random.choice(${1:lista})", "random.randint(1, 10)", "datetime.now().strftime(\"%d/%m/%Y %H:%M\")"], "description": "random y datetime"}
+}
